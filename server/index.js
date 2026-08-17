@@ -35,6 +35,13 @@ app.use(
 app.use(express.json());
 
 app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: 'Neon Notes API is running',
+  });
+});
+
+app.get('/', (req, res) => {
   res.json({
     message: 'Neon Notes API is running',
   });
